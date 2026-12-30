@@ -1,22 +1,22 @@
 # 001 · Looking back: the first fire
 
-Every settlement in One More Winter begins the same way: a few people, a
-little gathered wood, and one fire that must not go out.
+Every story starts in the same place. A few people. Some wood. One fire.
 
-That fire was the first thing the game needed to feel right, because so much
-of life gathers around it. People warm themselves there, cook what the forest
-gave them, rest after work, and talk. When the fuel runs low, someone has to
-notice and bring more; when the night is long, everyone sleeps a little
-less soundly for knowing the fire is burning low.
+The fire must not go out. People sit near it to get warm. They cook food
+there. They rest there and talk there.
 
-The warmth had to behave like warmth, not like a number in a circle. The fire's
-own place is the hottest place of all, heat softens as it spreads outward,
-and a room being built around a hearth slowly becomes a refuge rather than a
-spot by a flame. Food put to the fire can be roasted; food left in the damp
-soon tells a different story.
+Someone must watch the wood. When the fire gets low, someone brings more.
 
-branches on the ground → a fire fed through the night → warmth reaching the rooms
+The heat feels natural. The hottest place is right by the fire. Farther
+away, the air gets colder. A room built around the fire becomes a warm
+place to stay, not just a spot near a flame.
 
-Next, people needed somewhere better than the open ground to sleep, and
-somewhere to keep what the summer gave them. The fire stayed, but the
-settlement around it began to grow walls.
+Food can be roasted at the fire. Food left in the damp soon goes bad.
+
+At first, branches lie on the ground. Later, the fire burns through the
+night. Later still, its warmth reaches the rooms.
+
+branches on the ground → a fire kept through the night → warmth in the rooms
+
+After that, people need better places to sleep and better places to keep
+food. Walls come next. The fire stays at the center.

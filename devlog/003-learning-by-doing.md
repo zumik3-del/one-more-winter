@@ -1,21 +1,20 @@
 # 003 · Looking back: learning by doing
 
-Nobody in the north researches anything at a bench. Knowledge arrives the way
-it would in a small settlement that has to survive: somebody half-remembers
-something, and the others talk it over until it can be tried.
+People in the north learn by trying. Nobody gains a new skill just by
+sitting at a bench.
 
-So a technique begins as a fragment — an idea noticed after work is done, a
-shape seen in the hands of someone who managed it once. Then the idea is tried
-for real, with wood and stone and fire at a suitable place of work. A tool made
-only for the trying is spent in the trying; it proves the way, and that is all
-it was ever for. At last, the one who managed the trial sits by the fire and
-talks it through with the others, and only then does the knowledge belong to
-the settlement.
+First, someone remembers part of an idea. The others talk about it. Then
+they try it for real, with wood, stone, and fire at the right place of
+work. A tool made only for the test is used up in the test. It proves
+that the way works, and that is all it needs to do.
 
-an idea remembered → a trial made by hand → a talk by the fire → the journal remembers
+After the test, the person who tried it tells the others by the fire.
+Only then does the whole settlement know. A journal keeps the story, so
+the lesson is not forgotten when winter comes.
 
-Roasting mushrooms, raising a sawmill, and cutting a stone pickaxe all arrived
-this way — the pickaxe's story began with the first stone brought home and
-stored, grew overnight into an idea, and became a real tool only after talk,
-proof, and a trial. The discovery journal keeps these little histories, so
-that what was learned the hard way is not forgotten by winter.
+an idea half-remembered → a real test by hand → a talk by the fire → the journal remembers
+
+Roasting mushrooms came this way. So did the sawmill. So did the stone
+pick. Its story began with the first stone brought home and put in the
+store. The next day, someone had an idea. The group talked, proved the
+need, and made a test pick. Only after that could they make a real one.
