@@ -2,6 +2,8 @@
 
 The game is being written piece by piece, but its shape is already clear: a
 small settlement, a fire that must not go out, and a year that ends in winter.
+This page is the map of what exists; the [developer diary](../devlog/README.md)
+keeps the story of how each piece arrived.
 
 ## A year that turns
 

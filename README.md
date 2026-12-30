@@ -28,3 +28,4 @@ alive in it, and a look at the roads it may yet take.
 
 - [Progress](docs/progress.md) — what the settlement already is
 - [Roadmap](docs/roadmap.md) — what may come in the winters ahead
+- [Developer diary](devlog/README.md) — how the settlement came to be, note by note
