@@ -4,42 +4,27 @@
 > This is the last place with smoke before the emptiness. In autumn they say:
 > one more winter. In spring they say it again.
 
-**One More Winter** is a colony survival sim set in the cold north, built in
-Godot 4.x with a 2D interface over a 3D voxel world. A handful of people keep
-a fire alive through the year: gather wood, store food, raise walls, learn by
-doing — and spend three seasons preparing for the fourth.
+**One More Winter** is a quiet survival story about a small settlement in the
+cold north. A handful of people live around one fire, gather wood and food,
+raise walls against the wind, and try to be ready when winter comes to collect
+its due.
 
-The year, not the day, is the unit of play. Spring, summer and autumn are for
-building, hunting, gathering and storing; winter is the test that decides
-whether all of it was enough. There is no army to fight and no enemy to defeat:
-the threats are cold, hunger, weather, beasts — and the mind of the people
-keeping the fire.
+The year is the heart of the game. Spring thaws the ground, summer gives a
+short bright season for building and wandering, autumn is the deadline for
+filling the store — and winter, long and dark, tests whether all of it was
+enough. There is no enemy army waiting beyond the trees. The dangers are the
+cold, hunger, bad weather, wild beasts, and the tired minds of people who have
+to keep going anyway.
 
-## What's in the game so far
+Life in the settlement is made of ordinary work: felling trees, hauling
+supplies, cooking a meal, mending a roof, sitting by the fire after a long
+day. Skills grow from the work itself, the sick are treated and carried to
+warmth, and new knowledge is earned by trying, failing, and talking it over
+by the fire — never bought or researched on command.
 
-- **Seasons and weather** — four 10-day seasons, a yearly curve of temperature
-  and day length, daily weather, lying snow, and regrowth that pauses in winter.
-- **People** — pawns with names and pasts whose skills grow by doing (chopping,
-  mining, construction, hauling, hunting, carpentry, medicine, cooking), mood
-  and breakdowns, daily schedules, health with frostbite, wounds and disease,
-  and social relations formed around a lit fire.
-- **Fire, heat and food** — campfires, hearths and stoves feeding a heat field;
-  berries, mushrooms, fishing and bow hunting; butchering and roasting; food
-  spoilage that punishes damp and careless storage.
-- **Building** — construction sites, walls, doors, floors, foundations,
-  furniture, demolition, upper floors, roofs, stairs, a dug cellar, structural
-  support and collapse, and rooms the game detects from your walls.
-- **Tools and knowledge** — tools carried in hand and fetched when missing;
-  techniques are remembered from fragments, tried for real at a station, then
-  formalised by discussing them by the fire. A discovery journal and an
-  in-game encyclopedia record what the settlement has learned.
-- **Guided start** — a staged tutorial, English/Russian interface text, and a
-  chronicle of the settlement's first days.
+The game is still being written and is not released. This repository is only
+its public notebook: a page about the project, a record of what is already
+alive in it, and a look at the roads it may yet take.
 
-## Status
-
-In development, not released. This repository holds the public page and
-documentation only — no game code or builds are published here.
-
-- [Progress](docs/progress.md) — what is built and what was recently fixed
-- [Roadmap](docs/roadmap.md) — planned systems and open questions
+- [Progress](docs/progress.md) — what the settlement already is
+- [Roadmap](docs/roadmap.md) — what may come in the winters ahead
