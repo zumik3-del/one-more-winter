@@ -18,6 +18,7 @@ floors → rooms that hold warmth
 - [001 · Looking back: the first fire](001-the-first-fire.md)
 - [002 · Looking back: a home grows upward](002-a-home-grows-upward.md)
 - [003 · Looking back: learning by doing](003-learning-by-doing.md)
+- [004 · Looking back: the way back home](004-the-way-back-home.md)
 
 ## Pictures
 
