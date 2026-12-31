@@ -9,7 +9,7 @@ edge of the northern dusk. Quiet music starts with the opening
 itself, and leaving and entering pass through the same dark fade, so
 nothing flashes or jumps.
 
-![By the fire — the picture behind the start screen](004-by-the-fire.jpg)
+![By the fire — the picture behind the start screen](images/004-by-the-fire.jpg)
 
 Then comes the part that makes a game feel like a place you live in:
 saving and returning. A settlement now keeps three slots — three
