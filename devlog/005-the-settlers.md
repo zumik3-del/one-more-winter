@@ -10,7 +10,7 @@ set aside, and tried again, and each attempt taught us what to look for —
 a man and a woman who belong in the same cold light, neither too grand
 for a woodpile nor too stiff to swing an axe.
 
-![The settlers — new figures of the settlement](images/005-the-settlers.jpg)
+<img src="images/005-the-settlers.jpg" alt="The settlers — new figures of the settlement" width="160">
 
 Even then the work was not done. A raised arm carried a flap of its
 owner's back with it, like a scrap of coat caught on the shoulder, and
